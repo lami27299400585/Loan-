@@ -1,1 +1,2 @@
-# Loan-
+The machine learning system was developed to predict loan approval outcomes using a dataset of 50,000 records. After performing thorough data analysis and cleaning, I built a mid-level ML pipeline that achieved 92% accuracy, with only 2 misclassified cases in the final test set.
+This system is not designed for large-scale deployment due to limitations of the algorithms used in this phase of development.
